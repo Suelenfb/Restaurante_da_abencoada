@@ -1,0 +1,20 @@
+# Dependências e builds
+node_modules
+dist
+.output
+.nitro
+.tanstack
+*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor / sistema
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.sw?

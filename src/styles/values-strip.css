@@ -1,0 +1,40 @@
+.values-strip {
+  display: flex;
+  justify-content: center;
+  gap: 105px;
+  background: var(--primary);
+  padding: 23px 5%;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.values-strip span {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+@media (max-width: 1000px) {
+  .values-strip {
+    gap: 55px;
+  }
+}
+
+@media (max-width: 760px) {
+  .values-strip {
+    padding: 18px 4%;
+    gap: 12px;
+    justify-content: space-around;
+  }
+
+  .values-strip span {
+    flex-direction: column;
+    gap: 7px;
+    font-size: 9px;
+    text-align: center;
+  }
+
+  .values-strip svg {
+    width: 18px;
+  }
+}

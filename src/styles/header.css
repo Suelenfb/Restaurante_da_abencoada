@@ -1,0 +1,184 @@
+.site-header {
+  height: var(--header-height);
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--background);
+}
+
+/* Logotipo (usado também no rodapé) */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--foreground);
+}
+
+.brand img {
+  width: 76px;
+  height: 51px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.brand span {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.brand small {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 8px;
+  letter-spacing: 0.16em;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.navigation {
+  display: flex;
+  gap: 29px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.navigation a {
+  transition: color 0.2s;
+}
+
+.navigation a:hover {
+  color: var(--restaurant-red);
+}
+
+.header-contact {
+  padding: 13px 17px;
+  font-size: 11px;
+}
+
+.mobile-toggle {
+  display: none;
+}
+
+/* Tablets e telas menores: menos espaço para o botão e o logotipo */
+@media (max-width: 1000px) {
+  .brand span {
+    font-size: 17px;
+  }
+
+  .header-contact {
+    font-size: 10px;
+    padding: 12px;
+  }
+}
+
+/* Celulares: cabeçalho compacto e menu em lista */
+@media (max-width: 760px) {
+  :root {
+    --header-height: 78px;
+  }
+
+  .site-header {
+    padding: 0 6%;
+    gap: 15px;
+  }
+
+  .brand img {
+    width: 61px;
+    height: 40px;
+  }
+
+  .brand span {
+    font-size: 16px;
+  }
+
+  .brand small {
+    font-size: 7px;
+  }
+
+  .header-contact {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: grid;
+    place-items: center;
+    border: 0;
+    background: transparent;
+    color: var(--foreground);
+    width: 36px;
+    height: 36px;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: var(--background);
+    z-index: 30;
+    padding: 25px 6%;
+    border-top: 1px solid var(--border);
+    box-shadow: 0 8px 15px oklch(0.1 0 0 / 0.1);
+  }
+
+  .navigation.is-open {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+}
+
+/* Tablets: botão de menu maior, menu abre abaixo do cabeçalho */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .site-header {
+    position: relative;
+  }
+
+  .header-contact {
+    margin-left: auto;
+  }
+
+  .mobile-toggle {
+    display: grid;
+    place-items: center;
+    background: transparent;
+    border: 0;
+    color: var(--foreground);
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: var(--background);
+    z-index: 30;
+    padding: 24px 5%;
+    border-top: 1px solid var(--border);
+  }
+
+  .navigation.is-open {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand {
+    gap: 9px;
+  }
+
+  .brand span {
+    font-size: 14px;
+  }
+}

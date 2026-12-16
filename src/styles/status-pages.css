@@ -1,0 +1,42 @@
+/* Páginas de erro (404 e falha de carregamento) */
+.status-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  background: var(--background);
+  text-align: center;
+}
+
+.status-card {
+  max-width: 448px;
+}
+
+.status-code {
+  font-family: var(--font-display);
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--restaurant-red);
+}
+
+.status-card h1 {
+  margin-top: 16px;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+}
+
+.status-message {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--muted-foreground);
+}
+
+.status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}

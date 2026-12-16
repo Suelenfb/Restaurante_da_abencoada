@@ -1,0 +1,20 @@
+/*
+ * Ponto de entrada dos estilos.
+ * A ordem dos imports importa: regras com a mesma especificidade seguem a ordem da cascata.
+ */
+@import "./reset.css";
+@import "./tokens.css";
+@import "./base.css";
+@import "./typography.css";
+@import "./buttons.css";
+@import "./header.css";
+@import "./hero.css";
+@import "./values-strip.css";
+@import "./story.css";
+@import "./menu.css";
+@import "./instagram.css";
+@import "./visit.css";
+@import "./footer.css";
+@import "./floating-whatsapp.css";
+@import "./status-pages.css";
+@import "./motion.css";

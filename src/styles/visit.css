@@ -1,0 +1,118 @@
+.visit-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 90px;
+  padding-top: 75px;
+  padding-bottom: 75px;
+}
+
+.visit-section > div > p {
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--muted-foreground);
+  margin: 21px 0 26px;
+}
+
+.visit-card {
+  background: var(--secondary);
+  padding: 31px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.visit-detail {
+  display: flex;
+  gap: 19px;
+}
+
+.visit-detail > svg {
+  color: var(--restaurant-red);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.visit-detail > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.visit-detail + .visit-detail {
+  margin-top: 25px;
+  border-top: 1px solid var(--border);
+  padding-top: 25px;
+}
+
+.visit-detail h3 {
+  font-size: 21px;
+}
+
+.visit-detail p {
+  color: var(--muted-foreground);
+  font-size: 12px;
+  line-height: 1.85;
+  margin: 0 0 11px;
+}
+
+/* Tabela de horários */
+.opening-hours {
+  margin: 13px 0 0;
+  min-width: 0;
+  width: 100%;
+  font-size: 12px;
+}
+
+.opening-hours > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 5px 0;
+}
+
+.opening-hours dt {
+  color: var(--muted-foreground);
+}
+
+.opening-hours dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.opening-hours .closed-day {
+  color: var(--restaurant-red);
+}
+
+@media (max-width: 1000px) {
+  .visit-section {
+    gap: 35px;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1000px) {
+  .visit-card {
+    padding: 24px;
+  }
+
+  .visit-detail {
+    gap: 13px;
+  }
+}
+
+@media (max-width: 760px) {
+  .visit-section {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .visit-card {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 400px) {
+  .opening-hours {
+    font-size: 11px;
+  }
+}

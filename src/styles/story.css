@@ -1,0 +1,33 @@
+.story {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 70px;
+  padding-top: 79px;
+  padding-bottom: 69px;
+}
+
+.story-copy p {
+  margin: 0 0 17px;
+  font-size: 13px;
+  color: var(--muted-foreground);
+  line-height: 1.9;
+}
+
+@media (max-width: 1000px) {
+  .story {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 760px) {
+  .story {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-top: 50px;
+    padding-bottom: 45px;
+  }
+
+  .story-copy p {
+    font-size: 12px;
+  }
+}

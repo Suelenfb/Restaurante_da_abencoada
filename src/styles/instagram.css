@@ -1,0 +1,102 @@
+.instagram-section {
+  background: var(--secondary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.instagram-inner {
+  padding-top: 45px;
+  padding-bottom: 45px;
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.instagram-symbol {
+  color: var(--restaurant-red);
+  border: 1px solid var(--border);
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.instagram-inner h2 {
+  font-size: 29px;
+}
+
+.instagram-inner .eyebrow {
+  margin-bottom: 10px;
+  font-size: 8px;
+}
+
+.instagram-inner p {
+  font-size: 11px;
+  color: var(--muted-foreground);
+  margin: 13px 0 0;
+}
+
+.instagram-inner .button {
+  margin-left: auto;
+  font-size: 11px;
+  gap: 12px;
+  padding: 14px 22px;
+}
+
+@media (max-width: 1000px) {
+  .instagram-inner {
+    flex-wrap: wrap;
+  }
+
+  .instagram-inner .button {
+    margin-left: 102px;
+  }
+}
+
+@media (max-width: 760px) {
+  .instagram-inner {
+    padding-top: 35px;
+    padding-bottom: 35px;
+    gap: 18px;
+  }
+
+  .instagram-symbol {
+    width: 48px;
+    height: 48px;
+  }
+
+  .instagram-symbol svg {
+    width: 24px;
+  }
+
+  .instagram-inner > div:nth-child(2) {
+    flex: 1;
+  }
+
+  .instagram-inner h2 {
+    font-size: 24px;
+  }
+
+  .instagram-inner .eyebrow {
+    font-size: 7px;
+  }
+
+  .instagram-inner .button {
+    margin: 5px 0 0;
+  }
+
+  .instagram-inner p {
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 360px) {
+  .instagram-inner .button {
+    max-width: 100%;
+    font-size: 11px;
+    gap: 8px;
+    padding: 14px 16px;
+  }
+}

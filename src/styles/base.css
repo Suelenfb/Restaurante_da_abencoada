@@ -1,0 +1,44 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+a,
+button {
+  outline-offset: 5px;
+}
+
+/* Contêiner central das seções */
+.section-wrap {
+  max-width: 1140px;
+  margin: auto;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+@media (max-width: 760px) {
+  .section-wrap {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+}

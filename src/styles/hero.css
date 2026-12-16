@@ -1,0 +1,152 @@
+.hero {
+  position: relative;
+  min-height: 660px;
+  overflow: hidden;
+  background: var(--restaurant-dark);
+  color: var(--restaurant-light);
+}
+
+.hero-poster,
+.hero-video,
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Degradê escuro à esquerda, para dar contraste ao texto sobre o vídeo */
+.hero-shade {
+  background:
+    linear-gradient(
+      90deg,
+      oklch(0.12 0.008 65 / 0.92) 0%,
+      oklch(0.12 0.008 65 / 0.73) 38%,
+      oklch(0.12 0.008 65 / 0.08) 100%
+    ),
+    linear-gradient(0deg, oklch(0.12 0.008 65 / 0.45), transparent 35%);
+}
+
+/* Animação de entrada do conteúdo do hero */
+.hero-content {
+  position: relative;
+  padding: 87px 6% 95px;
+  animation: gentle-arrive 0.8s ease-out both;
+}
+
+.hero-eyebrow {
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.hero-eyebrow span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.hero-content p {
+  font-size: 14px;
+  line-height: 1.85;
+  color: oklch(0.9 0.006 85);
+  margin: 24px 0 30px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.hero-contact {
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 25px;
+  left: 6%;
+  right: 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+
+.hero-bottom a,
+.hero-bottom span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Botão de pausar/reproduzir o vídeo */
+.hero-bottom button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid oklch(0.99 0 0 / 0.4);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--restaurant-light);
+}
+
+@keyframes gentle-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: 645px;
+  }
+
+  .hero-content {
+    padding: 70px 7% 90px;
+  }
+
+  .hero-shade {
+    background: linear-gradient(90deg, oklch(0.12 0.008 65 / 0.87), oklch(0.12 0.008 65 / 0.5));
+  }
+
+  .hero-eyebrow {
+    font-size: 8px;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-content p {
+    font-size: 13px;
+  }
+
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .hero-bottom {
+    left: 7%;
+    right: 7%;
+    font-size: 8px;
+  }
+
+  .hero-bottom > span {
+    display: none;
+  }
+}
